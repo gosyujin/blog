@@ -18,7 +18,7 @@ old_url: http://d.hatena.ne.jp/kk_Ataka/20151013/1444700301
     - TA: 渋川さん、自分
 
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr">Sphinx hands-on!! at <a href="https://twitter.com/hashtag/PyConJP?src=hash">#PyConJP</a> by <a href="https://twitter.com/hashtag/sphinxjp?src=hash">#sphinxjp</a> (@ プラザ平成 in 江東区, 東京都 w/ <a href="https://twitter.com/takanory">@takanory</a>) <a href="https://t.co/0xK38ataBA">https://t.co/0xK38ataBA</a> <a href="http://t.co/zkC4ZJJ5zf">pic.twitter.com/zkC4ZJJ5zf</a></p>&mdash; Takayuki Shimizukawa (@shimizukawa) <a href="https://twitter.com/shimizukawa/status/652300407063080960">2015, 10月 9</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ## 振り返りKPT
 
@@ -59,4 +59,4 @@ old_url: http://d.hatena.ne.jp/kk_Ataka/20151013/1444700301
     - Pythonのドキュメント、Sphinx以前はどうなっていたの？という質問に対してスッ…と以下のページ
 
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr">Sphinx以前の世界 <a href="https://t.co/3vghEcKtod">https://t.co/3vghEcKtod</a> <a href="https://twitter.com/hashtag/sphinxjp?src=hash">#sphinxjp</a></p>&mdash; 渋川よしき (@shibu_jp) <a href="https://twitter.com/shibu_jp/status/652292850655232000">2015, 10月 9</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

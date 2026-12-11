@@ -86,7 +86,7 @@ for (i = 0; i <= descList.length - 1; i++) {
     descList[i].classList.add('desc');
 }
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/1.5.0/list.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/1.5.0/list.js" integrity="sha512-b/DMBeOiuqAIjXT0eXXI3vR+zoH09WGZdOkZ30SarP0y3nwEyYyLl7mXjWJ/PhZqG5RRROHAuiBpNnKbHxzYKg==" crossorigin="anonymous"></script>
 <script>
 var options = { valueNames: [ 'title', 'desc' ] };
 var bookList = new List('book-list', options);

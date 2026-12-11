@@ -48,7 +48,7 @@ connpassに資料、Toggeterに当日の様子がまとまっています。
 - SphinxCon 2016開催決定！？
 
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr"><a href="https://twitter.com/hashtag/sphinxjp?src=hash">#sphinxjp</a> SphinxCon 2016開催の暗示だ！ <a href="https://t.co/h3KVQR7oWv">pic.twitter.com/h3KVQR7oWv</a></p>&mdash; ごしゅじん (@kk_Ataka) <a href="https://twitter.com/kk_Ataka/status/669120944447713280">2015, 11月 24</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ## 以下、自分で見直す用
 
@@ -59,12 +59,12 @@ connpassに資料、Toggeterに当日の様子がまとまっています。
 ### 「Sphinxで電子書籍を書こうと色々やってみた」@momijiameさん
 
 <a class="embedly-card" href="https://speakerdeck.com/momijiame/sphinxcon-jp-2015-sphinxdedian-zi-shu-ji-woshu-koutose-yatutemita">SphinxCon JP 2015 - Sphinxで電子書籍を書こうと色々やってみた</a>
-<script async src="//cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>
+<script async src="https://cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>
 
 ### 「SphinxでMarkdownを使う(仮)」@r_rudiさん
 
 <a class="embedly-card" href="https://speakerdeck.com/shirou/sphinx-with-markdown">Sphinx with Markdown</a>
-<script async src="//cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>
+<script async src="https://cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>
 
 ### 「Sphinxで手軽に作るドキュメント」@usaturnさん
 
@@ -81,4 +81,4 @@ connpassに資料、Toggeterに当日の様子がまとまっています。
 ### 「All docs lead to Sphinx」洪民憙さん
 
 <a class="embedly-card" href="https://speakerdeck.com/minhee/all-docs-lead-to-sphinx">All docs lead to Sphinx</a>
-<script async src="//cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>
+<script async src="https://cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>

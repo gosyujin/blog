@@ -8,8 +8,6 @@ contentDir    = "md"
 ignoreFiles   = ["\\var/$"]
 enableGitInfo = true
 
-googleAnalytics = "UA-34929069-1"
-
 footnoteAnchorPrefix       = "#"
 footnoteReturnLinkContents = "##"
 

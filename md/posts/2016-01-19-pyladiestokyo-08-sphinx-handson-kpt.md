@@ -14,7 +14,7 @@ old_url: http://d.hatena.ne.jp/kk_Ataka/20160119/1453186203
 - [PyLadies Tokyo Meetup #8 - connpass](http://pyladies-tokyo.connpass.com/event/24076/)
 
 <blockquote class="twitter-tweet" lang="ja"><p lang="en" dir="ltr">Sphinx hands-on in PyLadies Tokyo Meetup#8 !! <a href="https://twitter.com/hashtag/sphinxjp?src=hash">#sphinxjp</a> <a href="https://twitter.com/hashtag/PyLadiesTokyo?src=hash">#PyLadiesTokyo</a> <a href="https://t.co/hfwwMZb6hA">pic.twitter.com/hfwwMZb6hA</a></p>&mdash; sphinx-users.jp (@sphinxjp) <a href="https://twitter.com/sphinxjp/status/688265828190404608">2016, 1月 16</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ## 振り返りKPT
 

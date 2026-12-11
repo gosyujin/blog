@@ -18,7 +18,7 @@ old_url: http://d.hatena.ne.jp/kk_Ataka/20151101/1446370179
 <iframe src="//www.slideshare.net/slideshow/embed_code/key/FH0j2dSC45Yqko" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/kk_Ataka/jus-sphinx-sphinx-54608065" title="JUS関西 Sphinxワークショップ@関西 Sphinx事例紹介" target="_blank">JUS関西 Sphinxワークショップ@関西 Sphinx事例紹介</a> </strong> from <strong><a href="//www.slideshare.net/kk_Ataka" target="_blank">kk_Ataka</a></strong> </div>
 
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr"><a href="https://twitter.com/hashtag/sphinxjp?src=hash">#sphinxjp</a> ワークショップ@関西で、 <a href="https://twitter.com/kk_Ataka">@kk_Ataka</a> の事例紹介中 <a href="https://t.co/LWPFjZLKyf">pic.twitter.com/LWPFjZLKyf</a></p>&mdash; Takayuki Shimizukawa (@shimizukawa) <a href="https://twitter.com/shimizukawa/status/660324791375671297">2015, 10月 31</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ## 振り返りKPT
 
@@ -37,11 +37,11 @@ old_url: http://d.hatena.ne.jp/kk_Ataka/20151101/1446370179
     - 帰り際のドタバタ。危うく帰れなくなる所だった(一応、みんな無事に帰れた)
 
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr">やばい新幹線ぎりぎりかも</p>&mdash; ごしゅじん (@kk_Ataka) <a href="https://twitter.com/kk_Ataka/status/660429078990688256">2015, 10月 31</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr">新大阪着いた瞬間セブンセンシズに目覚めないとまずい</p>&mdash; ごしゅじん (@kk_Ataka) <a href="https://twitter.com/kk_Ataka/status/660429780626505729">2015, 10月 31</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr"><a href="https://twitter.com/kk_Ataka">@kk_Ataka</a> 新幹線逃した！</p>&mdash; Takayuki Shimizukawa (@shimizukawa) <a href="https://twitter.com/shimizukawa/status/660435286854209536">2015, 10月 31</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ### Try
 
@@ -65,7 +65,7 @@ WARNING: 'default' html theme has been renamed to 'classic'. Please change your 
 - 「ポーギーに話す」の正式名称および出典がわかった
 
 <blockquote class="twitter-tweet" lang="ja"><p lang="ja" dir="ltr">「自分の考えてる事を熊ちゃんに話して整理する」って手法、ググり方がわからなくて正式名称にたどり着けなかったんだけど今日清水川さんに正式名称教えてもらえた <a href="https://twitter.com/hashtag/sphinxjp?src=hash">#sphinxjp</a> - ポーギーに話す <a href="https://t.co/Y6I8yvo9NQ">https://t.co/Y6I8yvo9NQ</a></p>&mdash; ごしゅじん (@kk_Ataka) <a href="https://twitter.com/kk_Ataka/status/660419061218545664">2015, 10月 31</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 > その中にMITでは学生が教官を患わせる前に一度テディベアに説明しなければならないという話が載っている。
 
