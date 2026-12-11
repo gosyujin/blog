@@ -3,12 +3,6 @@
   <head>
     
       
-<script>
-window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-ga('create', 'UA-34929069-1', 'auto');
-ga('send', 'pageview');
-</script>
-<script async src='//www.google-analytics.com/analytics.js'></script>
 
     
 
@@ -192,7 +186,7 @@ for (i = 0; i <= descList.length - 1; i++) {
     descList[i].classList.add('desc');
 }
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/1.5.0/list.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/1.5.0/list.js" integrity="sha512-b/DMBeOiuqAIjXT0eXXI3vR+zoH09WGZdOkZ30SarP0y3nwEyYyLl7mXjWJ/PhZqG5RRROHAuiBpNnKbHxzYKg==" crossorigin="anonymous"></script>
 <script>
 var options = { valueNames: [ 'title', 'desc' ] };
 var bookList = new List('book-list', options);
@@ -848,10 +842,6 @@ var bookList = new List('book-list', options);
   </div>
 
 
-<div id="profile" class="Box Box-blue p-2 mb-3 mt-5">
-  <a href="https://pixe.la/" target="_blank"><h3>PageView@Pixela</h3></a>
-  <div id="svg-load-area"></div>
-</div>
 
 
 
@@ -879,17 +869,6 @@ var bookList = new List('book-list', options);
     </div>
 
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://unpkg.com/tippy.js@3/dist/tippy.all.min.js"></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', function(){
-        $('#svg-load-area').load('https://pixe.la/v1/users/gosyujin/graphs/page-view?mode=short', function(){
-           tippy('.each-day', {
-             arrow: true
-           });
-        });
-      });
-    </script>
 
     
     

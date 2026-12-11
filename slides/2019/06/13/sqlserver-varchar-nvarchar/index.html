@@ -7,13 +7,17 @@
     <title>reveal.js</title>
 
     <link rel="stylesheet" href=
-      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/reset.css">
+      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/reset.css"
+      integrity="sha512-Q4Cz3JE//UwVLFChrv/lzPe+rK0TVgs3uXcKEWpxZS9gXQ2VicPwx/CNfXG2CyFxwzlYKWKKiNk5aw21abBIzQ==" crossorigin="anonymous">
     <link rel="stylesheet" href=
-      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/reveal.css">
+      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/reveal.css"
+      integrity="sha512-fLvbu1Ha85oKB9EuW4afct+fNl7azQBfIknvLGRcsGovC4Qk7iMGkW7jNvTlJfA/l7oQTg88OGBq6EthtP41hw==" crossorigin="anonymous">
     <link rel="stylesheet" href=
-      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/theme/solarized.css">
+      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/theme/solarized.css"
+      integrity="sha512-awBa1gsy21CJftUedB5hDvWtyzJYmcgg8yXOrRkv3+0uj1cqanj/zgTCC9hsSXKEKfebJYB3UE/KkghV+z/ChA==" crossorigin="anonymous">
     <link rel="stylesheet" href=
-      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/lib/css/monokai.css">
+      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/lib/css/monokai.css"
+      integrity="sha512-ITi+aXPAZ6cIHUIulO7jdT3gOiN9w4xIkyqJjFleAkjp2PLj0+oKmjIRlEjudk1bBvjNu4EkyFMstRzwZ+E0GA==" crossorigin="anonymous">
 
     <style>
       @import url('https://fonts.googleapis.com/css?family=Source+Code+Pro&display=swap');
@@ -54,18 +58,41 @@
     </div>
 
     <script src=
-      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/js/reveal.js">
+      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/js/reveal.js"
+      integrity="sha512-kRM4F5t8uDoMi0/NA5SN8KmDBvqOBCkzy2z8mER4FulKiZMEhke3O2tunKKL71nLivtFByr67KGINiqDngeQqA==" crossorigin="anonymous">
+    </script>
+    <script src=
+      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/plugin/markdown/marked.js"
+      integrity="sha512-tR5H0p9pQEkjx9vrCkxpljoQxWWNQ1mOrz9H0Dpta+ceQgBfDPmKG5WjTMmyTcUNNASkV5pLcZ8vnNjv06Xl2A==" crossorigin="anonymous">
+    </script>
+    <script src=
+      "https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/plugin/markdown/markdown.js"
+      integrity="sha512-qZYVmq09YpMImtMu5xCDLS/mW4dCWoXngurz0kzqmeAT7y3orhqHl3NPAtrsPH3WM0JoYtWEqe1mCJ1ATACF9g==" crossorigin="anonymous">
     </script>
 
     <script>
       var link = document.createElement( 'link' );
       link.rel = 'stylesheet';
       link.type = 'text/css';
-      link.href = window.location.search.match( /print-pdf/gi ) ? 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/print/pdf.css' : 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/print/paper.css';
+      var isPdf = window.location.search.match( /print-pdf/gi );
+      link.href = isPdf ? 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/print/pdf.css' : 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/css/print/paper.css';
+      link.integrity = isPdf
+        ? 'sha512-+hIu3PJMJg2MsnR5TfEPPsTuGobLLFXq8Q3tzRjms0VqaLHDtj/8bEk66NIpyyVCfmCOx4HDlSZZB2GJq2SzDg=='
+        : 'sha512-0rc/pmg5ec+OT9yghwTDeOeIPR0qCeDpWAsMI4SIWTUcX1EBYG/w7OfG5vin16Sb0YgvS5jSCC8g+zD+BONMGQ==';
+      link.crossOrigin = 'anonymous';
       document.getElementsByTagName( 'head' )[0].appendChild( link );
     </script>
 
     <script>
+      // highlight.js は元の設定(async: true)と同じく、スライドの準備ができてから読み込む
+      document.querySelector( '.reveal' ).addEventListener( 'ready', function() {
+        var script = document.createElement( 'script' );
+        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/plugin/highlight/highlight.js';
+        script.integrity = 'sha512-tCyScFdkpjSjUlVxMZ27PKYxIpbSBL6mF32ZWbolNrxRMeJXkZ7QDj5h4RsGSc5StaR0r0jRADY+yDhQjOQ9Xg==';
+        script.crossOrigin = 'anonymous';
+        document.body.appendChild( script );
+      } );
+
       Reveal.initialize({
         controls        : false,
         controlsTutorial: true,
@@ -79,15 +106,7 @@
         height          : 900,
         margin          : 0.1,
         minScale        : 0.2,
-        maxScale        : 1.5,
-
-        dependencies: [
-          { src: 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/plugin/markdown/marked.js' },
-          { src: 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/plugin/markdown/markdown.js' },
-          { src: 'https://cdnjs.cloudflare.com/ajax/libs/reveal.js/3.8.0/plugin/highlight/highlight.js', async: true },
-
-          { src: 'https://gosyujin.github.io/slides/notes/notes.js', async: true }
-        ]
+        maxScale        : 1.5
       });
     </script>
   </body>
